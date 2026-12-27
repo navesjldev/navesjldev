@@ -1,0 +1,180 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="340" viewBox="0 0 1280 340" fill="none" role="img" aria-label="Naves — Apenas um vibecoder">
+  <defs>
+    <linearGradient id="bg" x1="640" y1="0" x2="640" y2="340" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#05070f"/>
+      <stop offset="1" stop-color="#0a0f1f"/>
+    </linearGradient>
+
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" stroke="#1e293b" stroke-opacity=".55" stroke-width="1"/>
+    </pattern>
+    <radialGradient id="gridFade" cx="640" cy="170" r="620" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#fff" stop-opacity=".9"/>
+      <stop offset=".7" stop-color="#fff" stop-opacity=".25"/>
+      <stop offset="1" stop-color="#fff" stop-opacity="0"/>
+    </radialGradient>
+    <mask id="gridMask">
+      <rect width="1280" height="340" fill="url(#gridFade)"/>
+    </mask>
+
+    <radialGradient id="glowRed" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(90 10) rotate(32) scale(430 300)">
+      <stop offset="0" stop-color="#ff3b5c" stop-opacity=".42"/>
+      <stop offset="1" stop-color="#ff3b5c" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowCyan" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(1190 40) rotate(150) scale(430 320)">
+      <stop offset="0" stop-color="#22d3ee" stop-opacity=".34"/>
+      <stop offset="1" stop-color="#22d3ee" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowViolet" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(640 360) rotate(-90) scale(560 230)">
+      <stop offset="0" stop-color="#a855f7" stop-opacity=".26"/>
+      <stop offset="1" stop-color="#a855f7" stop-opacity="0"/>
+    </radialGradient>
+
+    <linearGradient id="title" x1="360" y1="150" x2="920" y2="230" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#ff4d6d">
+        <animate attributeName="stop-color" values="#ff4d6d;#ff8a5c;#ff4d6d" dur="9s" repeatCount="indefinite"/>
+      </stop>
+      <stop offset=".5" stop-color="#b06cff"/>
+      <stop offset="1" stop-color="#22d3ee">
+        <animate attributeName="stop-color" values="#22d3ee;#5eead4;#22d3ee" dur="9s" repeatCount="indefinite"/>
+      </stop>
+    </linearGradient>
+    <linearGradient id="rule" x1="380" y1="0" x2="900" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#ff4d6d" stop-opacity="0"/>
+      <stop offset=".25" stop-color="#ff4d6d"/>
+      <stop offset=".5" stop-color="#a855f7"/>
+      <stop offset=".75" stop-color="#22d3ee"/>
+      <stop offset="1" stop-color="#22d3ee" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="scan" x1="640" y1="0" x2="640" y2="40" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#22d3ee" stop-opacity="0"/>
+      <stop offset=".5" stop-color="#22d3ee" stop-opacity=".14"/>
+      <stop offset="1" stop-color="#22d3ee" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="pulseCyan" x1="0" y1="0" x2="1280" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#22d3ee" stop-opacity="0"/>
+      <stop offset=".5" stop-color="#22d3ee"/>
+      <stop offset="1" stop-color="#22d3ee" stop-opacity="0"/>
+    </linearGradient>
+
+    <filter id="blurTitle" x="-20%" y="-60%" width="140%" height="220%">
+      <feGaussianBlur stdDeviation="18"/>
+    </filter>
+
+    <style>
+      .mono { font-family: 'JetBrains Mono', 'Cascadia Code', 'Fira Code', Consolas, 'Courier New', monospace; }
+      .hud { font-family: 'JetBrains Mono', 'Cascadia Code', 'Fira Code', Consolas, 'Courier New', monospace; font-size: 12px; letter-spacing: 3px; fill: #64748b; }
+    </style>
+  </defs>
+
+  <!-- backdrop -->
+  <rect width="1280" height="340" fill="url(#bg)"/>
+  <rect width="1280" height="340" fill="url(#grid)" mask="url(#gridMask)"/>
+  <rect width="1280" height="340" fill="url(#glowRed)"/>
+  <rect width="1280" height="340" fill="url(#glowCyan)"/>
+  <rect width="1280" height="340" fill="url(#glowViolet)"/>
+
+  <!-- corner brackets -->
+  <g stroke="#22d3ee" stroke-width="2" stroke-linecap="square" opacity=".6">
+    <path d="M26 62V26h36"/>
+    <path d="M1218 26h36v36"/>
+    <path d="M26 278v36h36"/>
+    <path d="M1254 278v36h-36"/>
+  </g>
+
+  <!-- HUD strip -->
+  <text x="74" y="55" class="hud">
+    <tspan fill="#ff3b5c">●</tspan><tspan dx="6">REC</tspan><tspan dx="10" fill="#334155">//</tspan><tspan dx="10">SYS://NAVES</tspan><tspan dx="10" fill="#334155">//</tspan><tspan dx="10">BUILD 2026.12</tspan>
+  </text>
+  <text x="1206" y="55" text-anchor="end" class="hud">
+    <tspan>STATUS:</tspan><tspan dx="8" fill="#34d399">ONLINE</tspan>
+  </text>
+  <text x="74" y="307" class="hud" style="letter-spacing:2px">
+    <tspan fill="#334155">[</tspan><tspan dx="6">PYTHON</tspan><tspan dx="6" fill="#334155">·</tspan><tspan dx="6">JS</tspan><tspan dx="6" fill="#334155">·</tspan><tspan dx="6">CLOUDFLARE</tspan><tspan dx="6" fill="#334155">·</tspan><tspan dx="6">IA</tspan><tspan dx="6" fill="#334155">]</tspan>
+  </text>
+  <text x="1206" y="307" text-anchor="end" class="hud" style="letter-spacing:2px">0x4E 0x41 0x56 0x45 0x53</text>
+
+  <!-- circuit traces with travelling pulses -->
+  <g fill="none" stroke="#334155" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M26 150h94l30-30h64"/>
+    <path d="M26 206h64l28 28h74"/>
+    <path d="M1254 142h-104l-30-30h-64"/>
+    <path d="M1254 202h-78l-26-26h-70"/>
+  </g>
+  <g fill="none" stroke="url(#pulseCyan)" stroke-width="2.5" stroke-linecap="round">
+    <path d="M26 150h94l30-30h64" pathLength="300" stroke-dasharray="42 258">
+      <animate attributeName="stroke-dashoffset" from="300" to="0" dur="3.6s" repeatCount="indefinite"/>
+    </path>
+    <path d="M26 206h64l28 28h74" pathLength="300" stroke-dasharray="42 258">
+      <animate attributeName="stroke-dashoffset" from="300" to="0" dur="4.4s" begin="1.2s" repeatCount="indefinite"/>
+    </path>
+    <path d="M1254 142h-104l-30-30h-64" pathLength="300" stroke-dasharray="42 258">
+      <animate attributeName="stroke-dashoffset" from="300" to="0" dur="3.9s" begin="0.6s" repeatCount="indefinite"/>
+    </path>
+    <path d="M1254 202h-78l-26-26h-70" pathLength="300" stroke-dasharray="42 258">
+      <animate attributeName="stroke-dashoffset" from="300" to="0" dur="4.8s" begin="2s" repeatCount="indefinite"/>
+    </path>
+  </g>
+  <g>
+    <circle cx="214" cy="120" r="4" fill="#22d3ee"/>
+    <circle cx="214" cy="120" r="8" fill="none" stroke="#22d3ee" stroke-opacity=".4">
+      <animate attributeName="r" values="5;13;5" dur="2.4s" repeatCount="indefinite"/>
+      <animate attributeName="stroke-opacity" values=".6;0;.6" dur="2.4s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="192" cy="234" r="4" fill="#b06cff"/>
+    <circle cx="192" cy="234" r="8" fill="none" stroke="#b06cff" stroke-opacity=".4">
+      <animate attributeName="r" values="5;13;5" dur="2.8s" begin=".6s" repeatCount="indefinite"/>
+      <animate attributeName="stroke-opacity" values=".6;0;.6" dur="2.8s" begin=".6s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="1056" cy="112" r="4" fill="#22d3ee"/>
+    <circle cx="1056" cy="112" r="8" fill="none" stroke="#22d3ee" stroke-opacity=".4">
+      <animate attributeName="r" values="5;13;5" dur="2.6s" begin=".3s" repeatCount="indefinite"/>
+      <animate attributeName="stroke-opacity" values=".6;0;.6" dur="2.6s" begin=".3s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="1080" cy="176" r="4" fill="#ff4d6d"/>
+    <circle cx="1080" cy="176" r="8" fill="none" stroke="#ff4d6d" stroke-opacity=".4">
+      <animate attributeName="r" values="5;13;5" dur="3s" begin="1s" repeatCount="indefinite"/>
+      <animate attributeName="stroke-opacity" values=".6;0;.6" dur="3s" begin="1s" repeatCount="indefinite"/>
+    </circle>
+  </g>
+
+  <!-- floating particles -->
+  <g fill="#22d3ee">
+    <circle cx="300" cy="84" r="1.6" opacity=".5">
+      <animate attributeName="opacity" values=".15;.9;.15" dur="3.2s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="962" cy="70" r="1.6" fill="#ff4d6d" opacity=".5">
+      <animate attributeName="opacity" values=".15;.9;.15" dur="2.8s" begin=".8s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="1010" cy="262" r="1.6" fill="#b06cff" opacity=".5">
+      <animate attributeName="opacity" values=".15;.9;.15" dur="3.6s" begin="1.4s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="256" cy="270" r="1.6" opacity=".5">
+      <animate attributeName="opacity" values=".15;.9;.15" dur="3s" begin=".4s" repeatCount="indefinite"/>
+    </circle>
+  </g>
+
+  <!-- eyebrow -->
+  <g>
+    <rect x="336" y="92" width="74" height="1.5" fill="#ff4d6d" opacity=".7"/>
+    <rect x="870" y="92" width="74" height="1.5" fill="#22d3ee" opacity=".7"/>
+    <text x="640" y="98" text-anchor="middle" class="mono" font-size="15" font-weight="600" letter-spacing="7" fill="#94a3b8">APENAS UM VIBECODER</text>
+  </g>
+
+  <!-- title glow + title -->
+  <text x="655" y="222" text-anchor="middle" class="mono" font-size="132" font-weight="800" letter-spacing="34" fill="url(#title)" filter="url(#blurTitle)" opacity=".55">NAVES</text>
+  <text x="655" y="222" text-anchor="middle" class="mono" font-size="132" font-weight="800" letter-spacing="34" fill="url(#title)">NAVES</text>
+
+  <!-- rule under title -->
+  <rect x="360" y="252" width="560" height="2" rx="1" fill="url(#rule)"/>
+  <rect x="634" y="246" width="12" height="12" rx="2" transform="rotate(45 640 252)" fill="#0a0f1f" stroke="#22d3ee" stroke-width="1.5">
+    <animate attributeName="stroke-opacity" values=".35;1;.35" dur="2.6s" repeatCount="indefinite"/>
+  </rect>
+
+  <!-- sweeping scanline -->
+  <g opacity=".5">
+    <rect x="0" y="-40" width="1280" height="40" fill="url(#scan)">
+      <animateTransform attributeName="transform" type="translate" from="0 0" to="0 400" dur="6.5s" repeatCount="indefinite"/>
+    </rect>
+  </g>
+</svg>
